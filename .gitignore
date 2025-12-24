@@ -1,0 +1,95 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Віртуальне оточення
+.env
+.venv
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Пакети / залежності
+pip-wheel-metadata/
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# PyCharm / IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Логи та тимчасові файли
+*.log
+*.out
+*.tmp
+*.cache
+
+# Тести / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+
+# ML моделі та дані (якщо не хочете пушити великі файли)
+models/
+*.pkl
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.joblib
+data/
+datasets/
+*.csv
+*.parquet
+embeddings_cache.pkl
+
+# Кеші
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# OS файли
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Docker
+docker-compose.override.yml
+.env.local
+.env.development
+.env.production
+
+# Конфігураційні файли з секретами
+config/secrets.json
+*.key
+*.pem
+
+# Backup файли
+*.bak
+*.backup
+*~
+
+# Тестові файли
+xmpl.py
